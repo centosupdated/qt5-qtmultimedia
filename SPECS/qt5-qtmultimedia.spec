@@ -12,7 +12,7 @@
 Summary: Qt5 - Multimedia support
 Name:    qt5-%{qt_module}
 Version: 5.15.2
-Release: 1%{?dist}
+Release: 2%{?dist}
 # See LGPL_EXCEPTIONS.txt, LICENSE.GPL3, respectively, for exception details
 License: LGPLv2 with exceptions or GPLv3 with exceptions
 Url:     http://www.qt.io
@@ -178,6 +178,10 @@ popd
 %endif
 
 %changelog
+* Wed Apr 28 2021 Jan Grulich <jgrulich@redhat.com> - 5.15.2-2
+- Rebuild (binutils)
+  Resolves: bz#1930048
+
 * Sun Apr 04 2021 Jan Grulich <jgrulich@redhat.com> - 5.15.2-1
 - 5.15.2
   Resolves: bz#1930048
